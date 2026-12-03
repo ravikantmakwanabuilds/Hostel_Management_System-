@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { listComplaints, createComplaint, updateComplaint, deleteComplaint } from '../controllers/complaintController.js';
+import { protect, allow } from '../middleware/auth.js';
+const router = Router();
+router.use(protect);
+router.get('/', listComplaints);
+router.post('/', allow('student'), createComplaint);
+router.patch('/:id/status', allow('admin','warden'), updateComplaint);
+router.delete('/:id', allow('admin','warden'), deleteComplaint);
+export default router;

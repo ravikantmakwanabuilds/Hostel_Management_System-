@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import { listFees, createFee, payFee, updateFee, deleteFee } from '../controllers/feeController.js';
+import { protect, allow } from '../middleware/auth.js';
+const router = Router();
+router.use(protect);
+router.get('/', listFees);
+router.post('/', allow('admin','warden'), createFee);
+router.patch('/:id/pay', allow('admin','warden'), payFee);
+router.put('/:id', allow('admin','warden'), updateFee);
+router.delete('/:id', allow('admin','warden'), deleteFee);
+export default router;

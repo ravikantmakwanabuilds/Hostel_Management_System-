@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { listStudents, createStudent, updateStudent, deleteStudent } from '../controllers/studentController.js';
+import { protect, allow } from '../middleware/auth.js';
+const router = Router();
+router.use(protect, allow('admin','warden'));
+router.get('/', listStudents);
+router.post('/', createStudent);
+router.put('/:id', updateStudent);
+router.delete('/:id', deleteStudent);
+export default router;

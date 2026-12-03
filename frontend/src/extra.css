@@ -1,0 +1,232 @@
+/* Extra styles for the Shaktikrupa Residency branding (loaded after styles.css) */
+
+.sk-logo {
+  background: linear-gradient(135deg, #d4a64a, #f0cf85) !important;
+  color: #0f2c47 !important;
+  font-weight: 800;
+  font-size: 22px;
+  display: grid;
+  place-items: center;
+}
+
+.avatar-photo { object-fit: cover; border: 2px solid #d4a64a; background: #fff; }
+
+.hero-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+  padding: 28px 32px; margin-bottom: 24px; border-radius: 20px; color: #fff;
+  background:
+    linear-gradient(120deg, rgba(10,35,60,0.94), rgba(18,90,110,0.82)),
+    url("/hostel.jpg") center/cover;
+  box-shadow: 0 10px 30px rgba(15,44,71,0.18);
+}
+.hero-banner h1 { margin: 6px 0 4px; font-size: 30px; color: #fff; }
+.hero-banner p { margin: 0; opacity: 0.88; }
+.hero-tag { font-size: 12px; letter-spacing: 2px; color: #f0cf85; font-weight: 700; }
+
+.owner-chip {
+  display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 14px;
+  background: rgba(255,255,255,0.14); backdrop-filter: blur(6px);
+}
+.owner-chip img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid #d4a64a; }
+.owner-chip b, .owner-chip small { display: block; }
+.owner-chip small { opacity: 0.8; }
+
+.panel.about-panel { display: flex; gap: 0; overflow: hidden; padding: 0; margin-top: 24px; }
+.about-img { width: 38%; min-height: 220px; object-fit: cover; }
+.about-body { padding: 26px 28px; flex: 1; }
+.panel .about-body h3 { margin: 4px 0 8px; font-size: 22px; }
+.about-body p { color: #5b6f84; line-height: 1.6; }
+.about-owner { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+.about-owner img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid #d4a64a; }
+.about-owner b, .about-owner small { display: block; }
+.about-owner small { color: #7b8ea3; }
+
+@media (max-width: 700px) {
+  .about-panel { flex-direction: column; }
+  .about-img { width: 100%; height: 180px; }
+  .hero-banner { padding: 22px; }
+  .hero-banner h1 { font-size: 24px; }
+}
+
+/* ---------- Rooms page ---------- */
+.room-toolbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  margin: 24px 0 18px;
+}
+.chips { display: flex; gap: 8px; }kkk
+.chip {
+  padding: 8px 18px; border-radius: 999px; border: 1px solid #d9e2ec; background: #fff;
+  color: #4a5d73; font-weight: 600; font-size: 13px; cursor: pointer; transition: all .15s;
+}
+.chip:hover { border-color: #17687e; color: #17687e; }
+.chip.active { background: #17687e; border-color: #17687e; color: #fff; }
+
+.room-card { transition: box-shadow .2s, transform .2s; }
+.room-card:hover { box-shadow: 0 10px 28px rgba(15,44,71,0.10); transform: translateY(-2px); }
+
+.room-icon {
+  display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
+  background: #e8f1f5; color: #17687e;
+}
+.room-number { display: flex; align-items: center; font-weight: 700; }
+
+.meta-chips { display: flex; gap: 8px; margin: 10px 0 16px; }
+.meta-chips span {
+  font-size: 12px; font-weight: 600; color: #5b7a99; background: #f1f5f9;
+  padding: 4px 10px; border-radius: 999px;
+}
+
+.occ-head { display: flex; justify-content: space-between; font-size: 13px; color: #5b6f84; margin-bottom: 8px; }
+.occ-head b { color: #12304d; font-size: 15px; }
+.occ-pct { font-weight: 700; color: #12304d; }
+.occ-bar { height: 8px; background: #eaf0f5; border-radius: 999px; overflow: hidden; }
+.occ-bar span { display: block; height: 100%; border-radius: 999px; transition: width .3s; }
+.bar-low { background: #2bb08a; }
+.bar-mid { background: #e0a030; }
+.bar-full { background: #d9534f; }
+
+.rent-row {
+  display: flex; justify-content: space-between; align-items: baseline;
+  margin: 16px 0 14px; padding-top: 14px; border-top: 1px dashed #dde6ee; font-size: 13px; color: #7b8ea3;
+}
+.rent-row b { font-size: 18px; color: #12304d; }
+.rent-row small { font-weight: 500; color: #7b8ea3; margin-left: 2px; }
+
+.no-res { font-size: 13px; color: #9aa9b9; font-style: italic; padding: 4px 0 10px; }
+
+.room-foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid #eef2f6; display: flex; justify-content: flex-end; }
+.icon-danger {
+  display: inline-flex; align-items: center; gap: 6px; background: none; border: none;
+  color: #b3392f; font-size: 13px; font-weight: 600; cursor: pointer; padding: 6px 10px; border-radius: 8px;
+}
+.icon-danger:hover { background: #fdecea; }
+
+/* ---------- Small fixes ---------- */
+/* 'empty' class in styles.css adds 35px padding, so the legend dot uses its own class */
+.dot.vacant { background: #d9e0e8; }
+/* stop the status pill from stretching to the card height */
+.complaint-head > .pill { align-self: flex-start; }
+
+/* ---------- Fees page ---------- */
+.fee-progress { margin: 18px 0 0; padding: 18px 22px; }
+.due-late { color: #c75c4b !important; font-weight: 600; }
+.paid-tick { display: inline-flex; align-items: center; gap: 6px; color: #21855f; font-size: 11px; font-weight: 600; }
+.table-person small.block { margin-top: 2px; }
+
+/* ---------- Overview page ---------- */
+.hero-date { display: inline-block; margin-top: 12px; font-size: 12px; color: #f0cf85; font-weight: 600; letter-spacing: .3px; }
+
+.occ-wrap { display: flex; align-items: center; gap: 28px; margin-top: 18px; }
+.donut { width: 150px; height: 150px; flex: none; }
+.donut-bg { fill: none; stroke: #eaf0f5; stroke-width: 14; }
+.donut-fg { fill: none; stroke: #2bb08a; stroke-width: 14; stroke-linecap: round; transition: stroke-dasharray .6s; }
+.donut-num { font: 800 26px Manrope, sans-serif; fill: #173d59; }
+.donut-lbl { font-size: 10px; fill: #8291a1; }
+.occ-legend { flex: 1; display: grid; }
+.legend-row {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; color: #5b6f84; padding: 12px 0; border-bottom: 1px solid #eff2f5;
+}
+.legend-row:last-child { border-bottom: 0; }
+.legend-row b { color: #17344e; font-size: 16px; }
+
+.section-grid.equal { grid-template-columns: 1fr 1fr; }
+.link-more { font-size: 11px; font-weight: 700; color: #176d82; text-decoration: none; white-space: nowrap; }
+.link-more:hover { text-decoration: underline; }
+.recent-item { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid #eff2f5; }
+.recent-item:last-child { border-bottom: 0; }
+.recent-main { flex: 1; min-width: 0; }
+.recent-main b { display: block; font-size: 12px; color: #29445c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.recent-main small { display: block; font-size: 10px; color: #91a0ad; margin-top: 3px; }
+.recent-amt { font-weight: 700; font-size: 12px; color: #17344e; }
+.recent-empty { text-align: center; color: #9aa9b9; font-size: 12px; padding: 28px 0; }
+
+.alert-strip {
+  display: flex; gap: 12px; align-items: flex-start; margin-top: 18px;
+  background: #fff7e6; border: 1px solid #f6e3b5; color: #9a6b12; border-radius: 10px; padding: 15px 17px;
+}
+.alert-strip b { font-size: 12px; }
+.alert-strip p { margin: 4px 0 0; font-size: 11px; color: #a98031; }
+
+@media (max-width: 760px) {
+  .section-grid.equal { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .occ-wrap { flex-direction: column; align-items: stretch; }
+  .donut { align-self: center; }
+}
+
+/* ---------- Complaints page ---------- */
+.complaint-list { margin-top: 0; }
+.complaint-card { border-left: 4px solid #e3e9ee; }
+.complaint-card.status-danger { border-left-color: #d9534f; }
+.complaint-card.status-warning { border-left-color: #e0a030; }
+.complaint-card.status-success { border-left-color: #2bb08a; }
+.steps { display: flex; gap: 6px; margin: 4px 0 16px; }
+.step {
+  flex: 1; border-top: 3px solid #e3e9ee; padding-top: 7px; border-radius: 2px;
+  font-size: 10px; font-weight: 600; color: #9aa9b9;
+}
+.step.done { border-top-color: #2bb08a; color: #21855f; }
+
+/* ---------- Welcome screen (after login) ---------- */
+.welcome {
+  position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 24px;
+  background:
+    linear-gradient(160deg, rgba(10,35,60,0.93), rgba(18,90,110,0.85)),
+    url("/hostel.jpg") center/cover;
+  animation: welcomeFade .5s ease both;
+}
+.welcome.leaving { animation: welcomeOut .35s ease both; }
+.welcome-card {
+  width: min(460px, 100%); text-align: center; color: #fff; padding: 36px 32px 28px;
+  background: rgba(255,255,255,0.10); backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.18); border-radius: 24px;
+  box-shadow: 0 24px 70px rgba(5,20,35,0.45);
+  display: flex; flex-direction: column; align-items: center;
+  animation: welcomeRise .7s cubic-bezier(.2,.8,.2,1) both;
+}
+.welcome-logo {
+  width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center;
+  background: linear-gradient(135deg, #d4a64a, #f0cf85); color: #0f2c47; font-weight: 800; font-size: 26px;
+}
+.welcome-brand { margin-top: 12px; font-size: 11px; letter-spacing: 2.2px; font-weight: 700; color: #f0cf85; }
+.welcome-photo {
+  width: 104px; height: 104px; border-radius: 50%; object-fit: cover; margin: 24px 0 16px;
+  border: 3px solid #d4a64a; box-shadow: 0 0 0 6px rgba(212,166,74,0.18);
+}
+.welcome-initial { display: grid; place-items: center; background: #d9edf2; color: #17617a; font: 800 38px Manrope, sans-serif; }
+.welcome-greet { margin: 0; font-size: 15px; color: #cfe0ec; }
+.welcome h1 { margin: 4px 0 8px; font: 800 30px Manrope, sans-serif; letter-spacing: -0.5px; color: #fff; }
+.welcome-role {
+  font-size: 12px; font-weight: 600; padding: 5px 14px; border-radius: 999px;
+  background: rgba(255,255,255,0.14); color: #f0cf85;
+}
+.welcome-msg { margin: 18px 0 22px; font-size: 13px; line-height: 1.7; color: #c1d2df; max-width: 340px; }
+.welcome-btn { padding: 13px 24px; font-size: 13px; }
+.welcome-progress { width: 100%; height: 3px; margin-top: 22px; background: rgba(255,255,255,0.15); border-radius: 3px; overflow: hidden; }
+.welcome-progress span { display: block; height: 100%; background: #d4a64a; animation: welcomeBar 3.2s linear forwards; }
+.welcome-date { margin-top: 14px; font-size: 11px; color: #9db5c9; }
+
+@keyframes welcomeFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes welcomeOut { to { opacity: 0; transform: scale(1.02); } }
+@keyframes welcomeRise { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes welcomeBar { from { width: 0; } to { width: 100%; } }
+
+/* ---------- Edit / delete actions ---------- */
+.row-actions { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+.icon-edit {
+  display: inline-flex; align-items: center; gap: 6px; background: none; border: none;
+  color: #17687e; font-size: 12px; font-weight: 600; cursor: pointer; padding: 6px 10px; border-radius: 8px;
+}
+.icon-edit:hover { background: #e8f1f5; }
+.row-actions .icon-danger, .row-actions .icon-edit { padding: 6px 8px; }
+.room-foot { gap: 6px; }
+.error.span-two { grid-column: span 2; margin: 0; }
+.reply-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.reply-row input {
+  flex: 1; min-width: 0; border: 1px solid #dfe6ec; border-radius: 7px; padding: 9px 10px;
+  font-size: 12px; outline: none; background: #fff; color: #526779;
+}
+.reply-row input:focus { border-color: #4b9bab; box-shadow: 0 0 0 3px #4b9bab18; }
+@media (max-width: 560px) { .reply-row { flex-wrap: wrap; } }

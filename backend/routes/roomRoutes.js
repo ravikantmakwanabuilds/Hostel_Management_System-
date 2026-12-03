@@ -1,0 +1,12 @@
+import { Router } from 'express';
+import { listRooms, createRoom, allocateStudent, vacateStudent, deleteRoom, updateRoom } from '../controllers/roomController.js';
+import { protect, allow } from '../middleware/auth.js';
+const router = Router();
+router.use(protect);
+router.get('/', listRooms);
+router.post('/', allow('admin','warden'), createRoom);
+router.post('/:id/allocate', allow('admin','warden'), allocateStudent);
+router.post('/:id/vacate', allow('admin','warden'), vacateStudent);
+router.put('/:id', allow('admin','warden'), updateRoom);
+router.delete('/:id', allow('admin','warden'), deleteRoom);
+export default router;

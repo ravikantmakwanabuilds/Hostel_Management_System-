@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Single room illustration">
+<rect width="960" height="600" fill="#E8F1F5"/><rect y="470" width="960" height="130" fill="#D9C7A3"/>
+<rect x="690" y="70" width="190" height="170" rx="8" fill="#BFE0EC" stroke="#F4F1EA" stroke-width="10"/><line x1="785" y1="70" x2="785" y2="240" stroke="#F4F1EA" stroke-width="8"/>
+<rect x="70" y="80" width="150" height="26" rx="6" fill="#B8862B"/>
+<rect x="70" y="210" width="210" height="300" rx="14" fill="#C9D6DF"/>
+<rect x="80" y="220" width="190" height="280" rx="10" fill="#17687E"/>
+<rect x="80" y="300" width="190" height="200" rx="10" fill="#ffffff" opacity=".18"/>
+<rect x="98" y="232" width="154" height="52" rx="14" fill="#F4F1EA"/><rect x="760" y="330" width="170" height="14" rx="4" fill="#8A6A1F"/><rect x="770" y="344" width="10" height="120" fill="#8A6A1F"/><rect x="910" y="344" width="10" height="120" fill="#8A6A1F"/><rect x="800" y="296" width="70" height="36" rx="4" fill="#0F2C47"/>
+<text x="480" y="570" text-anchor="middle" font-family="Arial" font-size="26" fill="#0F2C47" opacity=".75">Single (illustration)</text></svg>
